@@ -1,0 +1,285 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Cairo", sans-serif;
+  color: #f3eee4;
+  background: #090a0e;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(ellipse at 50% 20%, #191a20 0%, #090a0e 65%);
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.topbar {
+  height: 82px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff12;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  color: #d6ad58;
+  border: 1px solid #d6ad5880;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.brand h1 {
+  font-family: Arial, sans-serif;
+  letter-spacing: 3px;
+  font-size: 16px;
+  margin: 0;
+}
+
+.brand p {
+  font-family: Arial, sans-serif;
+  font-size: 8px;
+  color: #a58c61;
+  letter-spacing: 2px;
+  margin: 5px 0 0;
+}
+
+.live {
+  font: 10px Arial;
+  color: #aaa;
+  letter-spacing: 1px;
+}
+
+.live span {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #8ecb91;
+  box-shadow: 0 0 10px #8ecb91;
+}
+
+.intro {
+  text-align: center;
+  padding: 54px 15px 30px;
+}
+
+.eyebrow {
+  color: #c7a45f;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 3px;
+}
+
+.intro h2 {
+  font-size: clamp(27px, 5vw, 44px);
+  margin: 13px 0;
+  font-weight: 700;
+}
+
+.intro h2 span {
+  color: #d6ad58;
+}
+
+.intro p {
+  color: #8e9099;
+  font-size: 13px;
+}
+
+.scene {
+  width: 90%;
+  max-width: 1250px;
+  height: min(66vw, 650px);
+  min-height: 390px;
+  margin: 10px auto 75px;
+  position: relative;
+  border: 1px solid #d6ad5840;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #090a0e;
+  box-shadow: 0 20px 90px #000b;
+}
+
+.scene canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+.scene-label {
+  position: absolute;
+  top: 20px;
+  left: 22px;
+  right: 22px;
+  display: flex;
+  justify-content: space-between;
+  color: #d6ad58;
+  font: 9px Arial, sans-serif;
+  letter-spacing: 2px;
+  pointer-events: none;
+}
+
+.scene-help {
+  position: absolute;
+  bottom: 17px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #090a0ed9;
+  border: 1px solid #ffffff20;
+  padding: 9px 17px;
+  border-radius: 30px;
+  font-size: 10px;
+  color: #c6c0b5;
+  pointer-events: none;
+}
+
+.equipment {
+  width: 88%;
+  max-width: 1150px;
+  margin: auto;
+  padding-bottom: 80px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.section-heading h2 {
+  font-size: 27px;
+  margin: 8px 0 0;
+}
+
+.count {
+  font: 9px Arial;
+  letter-spacing: 1px;
+  color: #777;
+}
+
+.equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.equipment-card {
+  min-height: 155px;
+  padding: 23px;
+  background: linear-gradient(145deg, #191a20, #101116);
+  border: 1px solid #ffffff12;
+  transition: 0.3s;
+}
+
+.equipment-card:hover {
+  border-color: #d6ad58;
+  transform: translateY(-4px);
+  background: #202027;
+}
+
+.equipment-card > span {
+  color: #d6ad58;
+  font: 11px Arial;
+}
+
+.equipment-card small {
+  display: block;
+  color: #747680;
+  font: 9px Arial;
+  letter-spacing: 1px;
+  margin-top: 15px;
+}
+
+.equipment-card h3 {
+  font-size: 16px;
+  margin: 9px 0 4px;
+}
+
+.equipment-card p {
+  color: #92939b;
+  font-size: 11px;
+  margin: 0;
+}
+
+footer {
+  border-top: 1px solid #ffffff12;
+  padding: 25px 6%;
+  display: flex;
+  justify-content: space-between;
+  color: #777;
+  font: 9px Arial;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 650px) {
+  .topbar {
+    padding: 0 5%;
+  }
+
+  .brand h1 {
+    font-size: 13px;
+  }
+
+  .live {
+    font-size: 8px;
+  }
+
+  .intro {
+    padding-top: 40px;
+  }
+
+  .scene {
+    width: 96%;
+    height: 480px;
+    min-height: 0;
+    margin-bottom: 55px;
+  }
+
+  .equipment {
+    width: 92%;
+  }
+
+  .equipment-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px;
+  }
+
+  .equipment-card {
+    padding: 15px;
+    min-height: 145px;
+  }
+
+  .equipment-card h3 {
+    font-size: 14px;
+  }
+
+  .count {
+    font-size: 7px;
+  }
+
+  footer {
+    font-size: 7px;
+  }
+}
