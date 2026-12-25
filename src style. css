@@ -12,8 +12,7 @@
 body {
   margin: 0;
   min-width: 320px;
-  background:
-    radial-gradient(ellipse at 50% 20%, #191a20 0%, #090a0e 65%);
+  background: radial-gradient(ellipse at 50% 20%, #191a20 0%, #090a0e 65%);
 }
 
 .app {
